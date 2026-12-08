@@ -1,0 +1,26 @@
+START
+
+DISPLAY "Enter your name to start the quiz."
+INPUT name
+
+SET Score to 0
+
+questions: {question1 : ans1          
+            question2 : ans1
+            question3 : ans3
+            question4 : ans4
+            question5 : ans5 }
+
+FOR question in questions
+    DISPLAY questions
+    IF answer = correct answer
+    THEN
+    Score + 1
+    DISPLAY "Correct!"
+    ELSE
+    Score + 0
+    DISPLAY "Incorrect!"
+
+DISPLAY "Thank you" name "for taking the quiz your score is" Score
+
+END
