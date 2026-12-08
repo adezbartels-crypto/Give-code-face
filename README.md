@@ -1,5 +1,3 @@
-Answer these in your README, in 100 words in total.
-
 1. Which parts of your Python code (calculations, conditions, input checks) can you still recognize in the app, and which disappeared or changed?
 Parts of my code were  replaced or changed into the programming language Lovable uses. in line 50 of the code a function has been created to store variables. The conditional statements of my Python code were replaced in the lovable code. My calculations were also replaced by functions.
 
