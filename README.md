@@ -9,3 +9,13 @@ The AI added some buttons and formatting to the frontend of the code. No part of
 
 4. Who could actually use this app, and what would you need to change before giving it to them?
 Students and Teachers could use this website. However for it to be an efficient learning platform, it would have features like classrooms to join, the ability to review past quizzes and see progress, search for quizzes based on their topic. A learning platform with these features would be good to use.
+
+
+APP LINK: 1) https://lovable.dev/preview/ZKtBzstURiKMxrfkOc8MDjwqAkGjIeaM
+          2) https://preview--storage-savvy-showdown.lovable.app/?__lovable_receipt=mat_7011vv4gfp8frba8yfrr5ntyhz
+
+TESTS
+Blank input box displayed correct error message ("Sorry you didn't answer the question.")
+Correct input displayed ("Correct!")
+Incorrect input displayed ("Inorrect!")
+Tests were also done to determine if the code was case sensitive, which it was, and incorrect spellings were also deemed incorrect answers.
