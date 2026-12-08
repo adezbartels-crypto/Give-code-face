@@ -1,0 +1,9 @@
+1. Here is my Python program. Build a simple, mobile-friendly web page that does exactly the same thing. Keep every rule, number and condition from my code the same. Don't add new features. (python code)
+
+2. Can you make the score of the question asked be shown before the follow up question is asked? It shouldn't look like a popup. Let the instruction be displayed before before the questions are asked. Let there be a 'next' button to move between questions. Once the answer has been determined as right or wrong, do not allow for it to be changed.
+
+3. Polish the quiz visuals while keeping the questions and scoring unchanged. Add colors like red/green when the answer is right or wrong.
+
+4. Give the option retake the quiz one more time with a button, "retake" and then if they're okay with the score exit quiz in like a smaller text. Apply appropriate puctuations as well.
+
+5. When the question is left blank and the alert is shown, alow for re-enterring, or if enter is clicked again without any repsonse inputted then move to next question.
